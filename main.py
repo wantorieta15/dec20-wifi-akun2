@@ -1,3 +1,9 @@
+"""Wi-Fi dies: a tiny router funeral that ends in a borrowed hotspot.
+
+Revision note: eulogies, cake, then the password — the backup plan
+escalates in one sentence and lands on "in the name of healing".
+"""
+
 import os
 
 ENTRY = (
